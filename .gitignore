@@ -1,0 +1,6 @@
+node_modules/
+.env
+uploads/mobil/*
+uploads/pembayaran/*
+!uploads/mobil/.gitkeep
+!uploads/pembayaran/.gitkeep
